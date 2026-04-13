@@ -1,0 +1,67 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center mt-4">
+    <h1 class="display-4" style="font-family: 'Georgia', serif; color: #d2691e;">RC Bakery</h1>
+    <p class="lead">Freshly baked breads, pastries, and custom cakes made with love.</p>
+    <hr />
+</div>
+
+<div class="container mt-5">
+    <div class="row">
+
+        <div class="col-md-6">
+            <h2 style="color: #8b4513;">Our Specialties</h2>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Classic French Macarons</h5>
+                    <p class="card-text">Delicate almond meringue shells with rich buttercream fillings.</p>
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Sourdough Bread</h5>
+                    <p class="card-text">Crispy crust with a soft, perfectly chewy center. Baked fresh daily.</p>
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Custom Celebration Cakes</h5>
+                    <p class="card-text">Beautifully decorated layered cakes for your special events.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <h2 style="color: #8b4513;">Place an Inquiry</h2>
+            <p>Use the form below to request a custom order. <em>(Note: Form logic coming soon!)</em></p>
+
+            <form>
+                <div class="mb-3">
+                    <label for="customerName" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="customerName" placeholder="Your Name">
+                </div>
+                <div class="mb-3">
+                    <label for="customerEmail" class="form-label">Email Address</label>
+                    <input type="email" class="form-control" id="customerEmail" placeholder="name@example.com">
+                </div>
+                <div class="mb-3">
+                    <label for="orderType" class="form-label">What are you looking for?</label>
+                    <select class="form-select" id="orderType">
+                        <option selected>Choose...</option>
+                        <option value="1">Custom Cake</option>
+                        <option value="2">Pastry Box</option>
+                        <option value="3">Catering</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="orderDetails" class="form-label">Order Details</label>
+                    <textarea class="form-control" id="orderDetails" rows="4" placeholder="Tell us about your theme, flavors, or allergies..."></textarea>
+                </div>
+                <button type="button" class="btn btn-primary" style="background-color: #d2691e; border-color: #d2691e;">Submit Request</button>
+            </form>
+        </div>
+
+    </div>
+</div>
